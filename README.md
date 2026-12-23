@@ -1,31 +1,31 @@
 # Makrem Bouslama
 
-**Software engineer, founder of [ALAMIA](https://www.alamia.ai/en/) and enterprise AI consultant**
+**Software engineer · Founder of [ALAMIA](https://www.alamia.ai/en/) · Enterprise AI consultant**
 
-I work with the people who run complex systems. When a regulation changes or a service fails, they need to know what happened, which evidence to trust and who can act.
+I help engineering and operations teams turn difficult decisions into software they can inspect and maintain.
 
-My job is to turn those decisions into software that people can inspect, challenge and maintain.
+Take an incident that looks familiar. Which earlier case is actually relevant? What changed since then? What should the engineer check before acting? Those questions shape how I design AI assistance for enterprise systems.
 
-## How I work with teams
+## Consulting
 
 **Forward deployed engineering**
 
-I sit with operators and engineers, trace a difficult case through the existing system and build the smallest useful change. We test it against real constraints and agree on who will own it.
+I work alongside the people who use and maintain the system. We trace one case from the first signal to the final decision, build a working change and test it together. The handover covers what can fail, how to recover and who owns the next change.
 
 **Enterprise AI**
 
-I design workflows where a model can suggest an explanation, cite its evidence and flag uncertainty. The person responsible for the decision can review the sources before acting.
+I design workflows that show the evidence behind a suggestion and give the reviewer a way to disagree. I use ambiguous cases to test when the system should ask for help.
 
 **Software architecture**
 
-I help teams modernize business applications, from data access and .NET services to the React interfaces people use every day. I pay particular attention to permissions, failure recovery and the cost of change.
+I work across .NET services, data access and React interfaces. For a modernization project, I start with dependencies and permissions, then identify a change the team can release and roll back independently.
 
-## What I’m building
+## Product work
 
-At ALAMIA, I’m building [NORMIA](https://normia.co/en/) for teams managing regulatory compliance across multiple sites. One question guides the design. *Can a site manager reconstruct why a requirement applied and what the team did about it?*
+At ALAMIA I’m building [NORMIA](https://normia.co/en/), proprietary software for regulatory compliance across multiple sites. A practical design test is whether a site manager can reconstruct why a requirement applied and what happened next.
 
 [Explore ALAMIA’s products and engineering services](https://github.com/makrambouslama/WORKSPACE)
 
 ## Work with me
 
-[Email me at ALAMIA](mailto:contact@alamia.ai) with the decision your team needs to make, the constraint that gets in the way and what a useful first result would look like. Please leave out confidential data.
+[Email me at ALAMIA](mailto:contact@alamia.ai) with a short description of the decision, the constraint and the first result you need. Please leave out confidential information.
