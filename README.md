@@ -1,129 +1,31 @@
-# 👋 Hi, I'm Makrem Bouslama
+# Makrem Bouslama
 
-### 🚀 Founder & CEO at ALAMIA
+**Software engineer, founder of [ALAMIA](https://www.alamia.ai/en/) and enterprise AI consultant**
 
-### 🤖 Enterprise AI Architect · Senior Software Engineer · SaaS Builder
+I work with the people who run complex systems. When a regulation changes or a service fails, they need to know what happened, which evidence to trust and who can act.
 
-I design and build **AI-powered enterprise platforms** for regulatory compliance, industrial operations, workflow automation and critical business systems.
+My job is to turn those decisions into software that people can inspect, challenge and maintain.
 
----
+## How I work with teams
 
-## 🔥 What I'm building
+**Forward deployed engineering**
 
-### 🧠 NORMIA
+I sit with operators and engineers, trace a difficult case through the existing system and build the smallest useful change. We test it against real constraints and agree on who will own it.
 
-An enterprise-grade **AI Regulatory Intelligence Platform** designed for complex and highly regulated organizations.
+**Enterprise AI**
 
-* 🌍 Multi-country regulatory monitoring
-* 📚 AI-powered legal knowledge base
-* ⚙️ Requirement extraction and applicability engine
-* ✅ Compliance assessments and action plans
-* 🔐 Granular roles and permissions
-* 📱 Secure offline audits
-* 📊 Executive compliance and risk dashboards
-* 🧾 Full traceability and audit trails
+I design workflows where a model can suggest an explanation, cite its evidence and flag uncertainty. The person responsible for the decision can review the sources before acting.
 
----
+**Software architecture**
 
-## 🏭 Enterprise Projects
+I help teams modernize business applications, from data access and .NET services to the React interfaces people use every day. I pay particular attention to permissions, failure recovery and the cost of change.
 
-### 💧 WATERP
+## What I’m building
 
-AI-assisted operational engineering for a large-scale water information system:
+At ALAMIA, I’m building [NORMIA](https://normia.co/en/) for teams managing regulatory compliance across multiple sites. One question guides the design. *Can a site manager reconstruct why a requirement applied and what the team did about it?*
 
-* ServiceNow ticket analysis
-* SQL and Oracle diagnostics
-* Batch failure investigation
-* Billing-cycle operations
-* Incident classification
-* Resolution playbooks
-* Controlled production workflows
+[Explore ALAMIA’s products and engineering services](https://github.com/makrambouslama/WORKSPACE)
 
-### 🎫 ServiceNow Automation
+## Work with me
 
-Transforming operational tickets into reusable engineering knowledge:
-
-* Automated triage
-* Root-cause investigation
-* Evidence organization
-* Historical incident retrieval
-* Knowledge and playbook generation
-
-### 💶 Financial AI
-
-Designing AI-assisted systems for:
-
-* Unbilled revenue estimation
-* Financial reporting
-* Data reconciliation
-* Explainable and auditable calculations
-
----
-
-## 🤖 AI Engineering
-
-* Agentic AI systems
-* Deterministic orchestration
-* Retrieval-Augmented Generation
-* AI regulatory ingestion
-* Document classification
-* Requirement extraction
-* Human-in-the-loop validation
-* Multi-model workflows
-* AI evaluation and guardrails
-* Auditability and decision traceability
-
-> AI should not only generate answers.
-> It should produce evidence, remain controlled and support accountable decisions.
-
----
-
-## 🛠️ Tech Stack
-
-### Backend
-
-`C#` `ASP.NET Core` `.NET` `REST APIs` `SQL Server` `Oracle` `PL/SQL`
-
-### Frontend
-
-`React` `Next.js` `Angular` `TypeScript` `JavaScript`
-
-### AI
-
-`OpenAI` `Codex` `Claude` `Claude Code` `Gemini` `RAG` `AI Agents`
-
-### Cloud & DevOps
-
-`Azure` `Vercel` `GitHub` `CI/CD` `PowerShell` `ServiceNow`
-
----
-
-## 🎯 Core Interests
-
-* 🤖 Enterprise AI
-* ⚖️ RegTech and compliance
-* 🏭 Industrial software
-* 🌍 Multi-country SaaS platforms
-* 🔐 Secure and auditable systems
-* 📊 Executive intelligence
-* ⚙️ Workflow automation
-* 📱 Offline-first applications
-
----
-
-## 🤝 Open to collaborate on
-
-* Enterprise AI platforms
-* Regulatory and compliance technology
-* Industrial digital transformation
-* AI agents and deterministic workflows
-* .NET, React and Next.js architectures
-* High-impact SaaS products
-
----
-
-## 📫 Contact
-
-📧 [makrambouslama@gmail.com](mailto:makrambouslama@gmail.com)
-🏢 Founder & CEO at **ALAMIA**
-💻 GitHub: [@makrambouslama](https://github.com/makrambouslama)
+[Email me at ALAMIA](mailto:contact@alamia.ai) with the decision your team needs to make, the constraint that gets in the way and what a useful first result would look like. Please leave out confidential data.
