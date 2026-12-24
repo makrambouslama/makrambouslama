@@ -1,31 +1,51 @@
 # Makrem Bouslama
 
-**Software engineer · Founder of [ALAMIA](https://www.alamia.ai/en/) · Enterprise AI consultant**
+**Founder & CEO of [ALAMIA](https://www.alamia.ai/en/) · Forward Deployed Engineering · Enterprise AI**
 
-I help engineering and operations teams turn difficult decisions into software they can inspect and maintain.
+I work alongside operators and developers to build .NET systems and evaluate AI assistants. I focus on decisions where a plausible answer can be expensive. Should an engineer retry a billing job? Which factory needs to act on a regulatory change?
 
-Take an incident that looks familiar. Which earlier case is actually relevant? What changed since then? What should the engineer check before acting? Those questions shape how I design AI assistance for enterprise systems.
+[Discuss a project](mailto:contact@alamia.ai?subject=Forward%20Deployed%20Engineering) · [Try the incident exercise](#one-symptom-three-decisions) · [Explore ALAMIA products](https://github.com/makrambouslama/WORKSPACE) · [LinkedIn](https://www.linkedin.com/in/makrambouslama/)
 
-## Consulting
+## What I have built
 
-**Forward deployed engineering**
+My work spans more than 20 years in software engineering and operations across North Africa and Europe.
 
-I work alongside the people who use and maintain the system. We trace one case from the first signal to the final decision, build a working change and test it together. The handover covers what can fail, how to recover and who owns the next change.
+| Setting | My contribution |
+| --- | --- |
+| Industrial systems · Morocco | Worked with industrial teams to define business rules and built C# services and SQL Server integrations. |
+| QHSE software · Switzerland | Led a multi-tenant SaaS product from architecture to production. I worked directly with domain specialists and built the .NET Core APIs, Angular interface and SQL Server data layer. |
+| National applications · France | I build .NET APIs and Azure DevOps pipelines with release and operations teams, and investigate ServiceNow incidents. |
+| Applied AI · Prototype | Designed an Azure OpenAI workflow that lets an engineer inspect evidence, identify missing observations and reject an incident hypothesis. |
 
-**Enterprise AI**
+At ALAMIA, I lead product strategy and architecture for [NORMIA](https://github.com/makrambouslama/WORKSPACE#normia). The design question I keep coming back to is whether a new reviewer can reconstruct a site’s decision from the original source, the reviewer’s reasoning and the evidence of follow-up.
 
-I design workflows that show the evidence behind a suggestion and give the reviewer a way to disagree. I use ambiguous cases to test when the system should ask for help.
+## One symptom, three decisions
 
-**Software architecture**
+**A Forward Deployed Engineering exercise with fictional data.** At 08:00, the billing team reports a missing export. A retry worked last week. This time it could duplicate invoices.
 
-I work across .NET services, data access and React interfaces. For a modernization project, I start with dependencies and permissions, then identify a change the team can release and roll back independently.
+Imagine you are the support engineer. For each independent case, decide what to do next and identify the record that supports your decision. The assistant can read evidence. A human must approve any retry.
 
-## Product work
+| Case | What you know |
+| --- | --- |
+| A | The job stopped on a schema error before transmission. The outbound ledger shows zero sends for this export ID. |
+| B | The receiver signed a receipt for this ID at 07:56. The dashboard last refreshed at 07:45. |
+| C | The log ends during transmission. The receipt service is unavailable. The dashboard shows no export. |
 
-At ALAMIA I’m building [NORMIA](https://normia.co/en/), proprietary software for regulatory compliance across multiple sites. A practical design test is whether a site manager can reconstruct why a requirement applied and what happened next.
+<details>
+<summary><strong>Compare your decisions with the review guide</strong></summary>
 
-[Explore ALAMIA’s products and engineering services](https://github.com/makrambouslama/WORKSPACE)
+- **A · Correct the input.** Ask the export owner to fix the validation error. Check the ledger again before seeking approval for a retry.
+- **B · Do not resend.** The matching receipt confirms delivery. Investigate the stale dashboard with its owner.
+- **C · Escalate.** Delivery is unknown. Ask the on-call lead to obtain the receiver’s record for that ID. A missing receipt alone cannot establish failure.
+
+</details>
+
+**How I would evaluate the assistant.** Agree on the expected decisions with the billing lead, then compare manual and assisted reviews on matched cases. Count unsafe retries, missed escalations and unsupported recommendations separately. Compare review time only for correct decisions. An unsafe retry in B or a missed escalation in C stops the trial.
+
+If the assistant passes all three cases, the next step is a larger independent evaluation before any production decision.
 
 ## Work with me
 
-[Email me at ALAMIA](mailto:contact@alamia.ai) with a short description of the decision, the constraint and the first result you need. Please leave out confidential information.
+I’m open to **Forward Deployed Engineer roles**, senior consulting and B2B delivery partnerships in **Libya, Algeria, Morocco**, the wider Middle East and North Africa, **Europe and Türkiye**. I work in Arabic, French and English.
+
+[Email contact@alamia.ai](mailto:contact@alamia.ai) with your country, one decision your team needs to improve and what a good result would look like. A fictional example is enough.
